@@ -1,0 +1,11 @@
+C:\Users\Ale\Desktop\SistemaRestaurante\bin\Debug\SistemaRestaurante.exe.config
+C:\Users\Ale\Desktop\SistemaRestaurante\bin\Debug\SistemaRestaurante.exe
+C:\Users\Ale\Desktop\SistemaRestaurante\bin\Debug\SistemaRestaurante.pdb
+C:\Users\Ale\Desktop\SistemaRestaurante\obj\Debug\SistemaRestaurante.csproj.AssemblyReference.cache
+C:\Users\Ale\Desktop\SistemaRestaurante\obj\Debug\SistemaRestaurante.Form1.resources
+C:\Users\Ale\Desktop\SistemaRestaurante\obj\Debug\SistemaRestaurante.Properties.Resources.resources
+C:\Users\Ale\Desktop\SistemaRestaurante\obj\Debug\SistemaRestaurante.csproj.GenerateResource.cache
+C:\Users\Ale\Desktop\SistemaRestaurante\obj\Debug\SistemaRestaurante.csproj.CoreCompileInputs.cache
+C:\Users\Ale\Desktop\SistemaRestaurante\obj\Debug\SistemaRestaurante.exe
+C:\Users\Ale\Desktop\SistemaRestaurante\obj\Debug\SistemaRestaurante.pdb
+C:\Users\Ale\Desktop\SistemaRestaurante\obj\Debug\SistemaRestaurante.exe.config
